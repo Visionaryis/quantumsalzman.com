@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audio wellness case study — Quantum Salzman</title>
+<meta name="description" content="Audio wellness case study: how Quantum Salzman took 7.8 (formerly Redpill Audio) from content and live demos to sales across Asia-Pacific and the USA.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ground:#f7f5f0; --surface:#fff; --ink:#14131a; --muted:#5b5966; --hairline:#d9d5cb;
+    --quantum:#7a5cff; --quantum-ink:#5b3fe0; --tint:#ece8ff; --echo1:rgba(122,92,255,.35); --echo2:rgba(122,92,255,.65);
+    --explorer:#1F7A5C; --interviewer:#2B4C9B; --event:#D08A2E; --product:#A8324A; --bio:#1E8A92; --sacred:#B48A3C;
+    --sans:Jost,Futura,"Century Gothic",system-ui,sans-serif; --serif:"Cormorant Garamond",Garamond,Georgia,serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --ground:#0e0d14; --surface:#17161f; --ink:#f4f2ec; --muted:#a9a6b8; --hairline:#2e2c3a;
+      --quantum:#8f78ff; --quantum-ink:#a898ff; --tint:#231d47; --echo1:rgba(143,120,255,.35); --echo2:rgba(143,120,255,.65); }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--ground); color:var(--ink); font-family:var(--sans); font-size:17px; line-height:1.6; }
+  a { color:var(--quantum-ink); }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+
+  .top { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 0; border-bottom:1px solid var(--hairline); }
+  .brand { display:flex; align-items:center; gap:12px; color:var(--ink); text-decoration:none; }
+  .brand svg { width:44px; height:auto; }
+  .brand b { font-weight:300; font-size:22px; letter-spacing:.02em; }
+  .brand span { font-family:var(--serif); font-weight:600; font-size:22px; letter-spacing:.06em; }
+  .top nav { display:flex; gap:22px; }
+  .top nav a { font-size:12px; font-weight:500; letter-spacing:.14em; text-transform:uppercase; color:var(--ink); text-decoration:none; }
+  .top nav a:hover { color:var(--quantum-ink); }
+
+  .hero { padding:72px 0 24px; }
+  .eyebrow { font-size:12px; font-weight:500; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); }
+  h1 { font-weight:300; font-size:clamp(40px,6vw,68px); line-height:1.05; margin:12px 0 14px; }
+  h1 em { font-family:var(--serif); font-style:italic; font-weight:500; }
+  .hero p { max-width:40em; color:var(--muted); font-size:19px; margin:0; }
+
+  .case { margin-top:56px; background:var(--surface); border:1px solid var(--hairline); border-radius:20px; overflow:hidden; }
+  .case-head { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr); }
+  .case-copy { padding:48px; }
+  .case-photo { position:relative; min-height:600px; overflow:hidden; background:#1a1830; }
+  .case-photo img { position:absolute; inset:0; width:100%; height:100%; }
+  .case-photo .bg { object-fit:cover; filter:blur(28px) saturate(1.2); transform:scale(1.15); opacity:.85; }
+  .case-photo .fg { object-fit:contain; }
+  .num { font-family:var(--serif); font-size:20px; color:var(--quantum-ink); }
+  h2 { font-weight:300; font-size:clamp(34px,4.4vw,52px); line-height:1.05; margin:6px 0 4px; }
+  .was { font-family:var(--serif); font-style:italic; font-size:21px; color:var(--muted); margin:0 0 20px; }
+  .summary { font-size:19px; margin:0 0 22px; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chip { font-size:12px; font-weight:500; letter-spacing:.1em; text-transform:uppercase; padding:6px 12px; border-radius:999px; color:#fff; }
+
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); border-top:1px solid var(--hairline); }
+  .stat { padding:28px 32px; border-right:1px solid var(--hairline); }
+  .stat:last-child { border-right:0; }
+  .stat b { display:block; font-weight:300; font-size:56px; line-height:1; color:var(--quantum-ink); }
+  .stat span { display:block; margin-top:8px; color:var(--muted); font-size:15px; }
+
+  .block { padding:48px; border-top:1px solid var(--hairline); }
+  h3 { font-size:12px; font-weight:500; letter-spacing:.18em; text-transform:uppercase; color:var(--muted); margin:0 0 20px; }
+
+  .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; }
+  .step { border-top:3px solid var(--c); padding-top:14px; }
+  .step h4 { font-weight:500; font-size:18px; margin:0 0 6px; }
+  .step p { margin:0; color:var(--muted); font-size:15.5px; }
+
+  table { width:100%; border-collapse:collapse; font-size:16px; }
+  th, td { padding:14px 12px; text-align:center; border-bottom:1px solid var(--hairline); }
+  th { font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); }
+  th:first-child, td:first-child { text-align:left; }
+  td:first-child { font-weight:500; }
+  .yes { display:inline-grid; place-items:center; width:26px; height:26px; border-radius:50%; background:var(--quantum); color:#fff; font-size:14px; }
+  .no { color:var(--hairline); }
+  .region { font-size:12px; color:var(--muted); font-weight:400; margin-left:8px; letter-spacing:.06em; }
+
+  .collage { display:flex; flex-wrap:wrap; justify-content:center; padding:8px 0; }
+  .card { --r:0deg; --y:0px; width:218px; margin:0 3px 28px; background:#fff; padding:10px 10px 14px; border-radius:6px;
+    box-shadow:0 10px 30px rgba(20,19,26,.18); transform:rotate(var(--r)) translateY(var(--y)); transition:transform .35s, box-shadow .35s; position:relative; cursor:zoom-in; }
+  .card:hover, .card:focus-within { transform:rotate(0) translateY(-6px) scale(1.06); z-index:5; box-shadow:0 18px 44px rgba(20,19,26,.28); }
+  .card img { display:block; width:100%; height:auto; border-radius:3px; }
+  .card figcaption { color:#14131a; font-size:13px; margin-top:8px; line-height:1.35; }
+  .card figcaption b { display:block; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--product); }
+  .card button { all:unset; display:block; cursor:zoom-in; }
+  .card button:focus-visible { outline:2px solid var(--quantum); outline-offset:3px; }
+
+  .card.land { width:330px; }
+  .brandlink { color:inherit; text-decoration:none; } .brandlink:hover { color:var(--quantum-ink); text-decoration:underline; text-underline-offset:6px; }
+  .privacy { font-style:italic; }
+  .collage { align-items:flex-start; }
+  .sub { margin:-8px 0 20px; color:var(--muted); font-size:15.5px; }
+  .pcap { position:absolute; left:16px; bottom:14px; color:#fff; font-size:12px; font-weight:500; letter-spacing:.14em; text-transform:uppercase; text-shadow:0 1px 6px rgba(0,0,0,.5); }
+  .brandline { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:32px; align-items:start; }
+  .brandline p { margin:0 0 12px; }
+  blockquote { margin:0; font-family:var(--serif); font-style:italic; font-size:28px; line-height:1.25; border-left:3px solid var(--quantum); padding-left:20px; }
+
+  .cta { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:20px; padding:40px 48px; background:var(--tint); }
+  .cta p { margin:0; font-size:19px; max-width:34em; }
+  .btn { display:inline-block; background:var(--quantum); color:#fff; text-decoration:none; font-weight:500; letter-spacing:.04em; padding:14px 22px; border-radius:999px; }
+  .btn:hover { background:color-mix(in srgb,var(--quantum) 85%,#000); }
+  .btn.ghost { background:transparent; color:var(--quantum-ink); border:1px solid var(--quantum); margin-left:8px; }
+
+  .more { margin:56px 0 0; padding:32px; border:1px dashed var(--hairline); border-radius:20px; text-align:center; color:var(--muted); }
+  footer { padding:56px 0 48px; color:var(--muted); font-size:14px; text-align:center; }
+
+  .lb { position:fixed; inset:0; background:rgba(10,9,14,.9); display:none; place-items:center; z-index:50; padding:24px; }
+  .lb.on { display:grid; }
+  .lb img { max-width:100%; max-height:86vh; border-radius:6px; }
+  .lb p { color:#fff; text-align:center; margin:12px 0 0; font-size:15px; }
+  .lb button { position:absolute; top:16px; right:20px; background:none; border:0; color:#fff; font-size:32px; cursor:pointer; }
+
+  @media (max-width:860px) {
+    .case-head, .brandline { grid-template-columns:1fr; }
+    .case-photo { min-height:520px; order:-1; }
+    .case-copy, .block { padding:32px 24px; }
+    .steps { grid-template-columns:1fr 1fr; }
+    .stats { grid-template-columns:1fr; }
+    .stat { border-right:0; border-bottom:1px solid var(--hairline); }
+    .cta { padding:32px 24px; }
+    .top nav { gap:14px; }
+    th, td { padding:12px 6px; font-size:15px; }
+    .region { display:none; }
+  }
+  @media (max-width:520px) { .steps { grid-template-columns:1fr; } .card { width:220px; margin:0 -8px 20px; } }
+  @media (prefers-reduced-motion: reduce) { .card { transition:none; } }
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <a class="brand" href="../index.html" aria-label="Quantum Salzman home">
+    <svg viewBox="0 0 116 98" fill="none" aria-hidden="true"><circle cx="40" cy="48" r="34" stroke="var(--echo1)" stroke-width="4"/><circle cx="56" cy="48" r="34" stroke="var(--echo2)" stroke-width="4"/><circle cx="72" cy="48" r="34" stroke="var(--ink)" stroke-width="5"/><line x1="86" y1="64" x2="108" y2="86" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/></svg>
+    <b>quantum</b><span>SALZMAN</span>
+  </a>
+  <nav><a href="../index.html">Personas</a><a href="../index.html#collaborate">Collaborate</a></nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow">Audio wellness case study</div>
+    <h1>From first demo <em>to sales,</em><br>across borders</h1>
+    <p>How the personas work together for a brand: I create the content, demonstrate the product in person at international events and on the road, and connect it with the venues, distributors and buyers who take it to market.</p>
+  </section>
+
+  <article class="case" id="seven-point-eight">
+    <div class="case-head">
+      <div class="case-copy">
+        <div class="num">01</div>
+        <h2><a class="brandlink" href="https://www.sevenpoint8.com/" target="_blank" rel="noopener">7.8</a></h2>
+        <p class="was">formerly Redpill Audio</p>
+        <p class="summary">I created content for <a href="https://www.sevenpoint8.com/" target="_blank" rel="noopener">7.8</a> and demonstrated its technology at international events and throughout my travels across Asia-Pacific and the USA, leading to sales in four countries and proposal requests in six.</p>
+        <div class="chips">
+          <span class="chip" style="background:var(--product)">Product reviews</span>
+          <span class="chip" style="background:var(--event)">Event promoter</span>
+          <span class="chip" style="background:var(--explorer)">Explorer</span>
+          <span class="chip" style="background:var(--interviewer)">Content creation</span>
+        </div>
+      </div>
+      <div class="case-photo"><img class="bg" src="../img/beach.jpg" alt="" aria-hidden="true"><img class="fg" src="../img/beach.jpg" alt="Alex Salzman with the Redpill Audio travel case on a beach in Phuket at sunset"><span class="pcap">On the road with 7.8 · Phuket</span></div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>4</b><span>countries with sales: Thailand, Indonesia, Australia, Malaysia</span></div>
+      <div class="stat"><b>6</b><span>countries with proposal requests coordinated, including Vietnam and the USA</span></div>
+      <div class="stat"><b>8</b><span>markets with live demos across Asia-Pacific and the USA, including Hong Kong</span></div>
+    </div>
+
+    <div class="block">
+      <h3>What I did</h3>
+      <div class="steps">
+        <div class="step" style="--c:var(--interviewer)"><h4>Created the content</h4><p>Photo and video content showing the product in real settings, used across 7.8's promotional channels and my own.</p></div>
+        <div class="step" style="--c:var(--event)"><h4>Demoed it live</h4><p>Hands-on demonstrations at international events, venues and private meetings, so people could experience it for themselves.</p></div>
+        <div class="step" style="--c:var(--explorer)"><h4>Opened new markets</h4><p>Took the technology with me across Asia-Pacific and the USA, introducing it to buyers, venues and partners in each country.</p></div>
+        <div class="step" style="--c:var(--product)"><h4>Coordinated proposals</h4><p>Gathered requests for proposals from interested buyers and handed qualified leads to the 7.8 team, turning demos into sales.</p></div>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>Where it happened</h3>
+      <table>
+        <thead><tr><th>Market</th><th>Live demos</th><th>Proposal requests</th><th>Sales</th></tr></thead>
+        <tbody>
+          <tr><td>Thailand<span class="region">Southeast Asia</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td></tr>
+          <tr><td>Indonesia<span class="region">Southeast Asia</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td></tr>
+          <tr><td>Malaysia<span class="region">Southeast Asia</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td></tr>
+          <tr><td>Australia<span class="region">Oceania</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td></tr>
+          <tr><td>Vietnam<span class="region">Southeast Asia</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="no" aria-label="No">–</span></td></tr>
+          <tr><td>Singapore<span class="region">Southeast Asia</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="no" aria-label="No">–</span></td><td><span class="no" aria-label="No">–</span></td></tr>
+          <tr><td>Hong Kong<span class="region">East Asia</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="no" aria-label="No">–</span></td><td><span class="no" aria-label="No">–</span></td></tr>
+          <tr><td>United States<span class="region">North America</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="yes" aria-label="Yes">✓</span></td><td><span class="no" aria-label="No">–</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="block">
+      <h3>Meeting potential customers</h3>
+      <p class="sub privacy">Faces blurred for privacy purposes.</p>
+      <div class="collage gal">
+        <figure class="card" style="--r:-3deg;--y:0px"><button type="button" data-cap="Venue demo · Walking a guest through a session · Thailand"><img src="../img/c78_lounge_th_b.jpg" alt="Alex Salzman guiding a guest through a 7.8 listening session in a Thai lounge venue" loading="lazy"></button><figcaption><b>Venue demo</b>Walking a guest through a session · Thailand</figcaption></figure>
+        <figure class="card" style="--r:2.5deg;--y:8px"><button type="button" data-cap="Clinic meeting · Vitallife · Phuket"><img src="../img/c78_vitallife_b.jpg" alt="Alex Salzman with the team at Vitallife Phuket" loading="lazy"></button><figcaption><b>Clinic meeting</b>Vitallife · Phuket</figcaption></figure>
+        <figure class="card" style="--r:-2deg;--y:0px"><button type="button" data-cap="Group demo · Presenting to a venue team · Malaysia"><img src="../img/c78_group_my_b.jpg" alt="Alex Salzman presenting 7.8 to a group in a Malaysian venue" loading="lazy"></button><figcaption><b>Group demo</b>Presenting to a venue team · Malaysia</figcaption></figure>
+        <figure class="card" style="--r:3deg;--y:8px"><button type="button" data-cap="Private demo · Discussing results with venue management · Malaysia"><img src="../img/c78_lounge_my_b.jpg" alt="Alex Salzman discussing a 7.8 session with venue management in Malaysia" loading="lazy"></button><figcaption><b>Private demo</b>Discussing results with venue management · Malaysia</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="block">
+      <h3>Setups and sessions</h3>
+      <p class="sub">The equipment installed on site, and guests, staff and decision-makers trying it for themselves. <span class="privacy">Faces blurred for privacy purposes.</span></p>
+      <div class="collage gal">
+        <figure class="card" style="--r:-3deg;--y:0px"><button type="button" data-cap="The kit · Speakers, travel case and demo card"><img src="../img/c78_kit.jpg" alt="7.8 speakers with the Redpill Audio travel case and demo card" loading="lazy"></button><figcaption><b>The kit</b>Speakers, travel case and demo card</figcaption></figure>
+        <figure class="card" style="--r:2deg;--y:8px"><button type="button" data-cap="On the road · The full demo kit, packed to travel"><img src="../img/c78_pack.jpg" alt="Open travel case holding the 7.8 speakers" loading="lazy"></button><figcaption><b>On the road</b>The full demo kit, packed to travel</figcaption></figure>
+        <figure class="card" style="--r:-2deg;--y:0px"><button type="button" data-cap="Wellness studio · Session setup in yoga studios at wellness centers"><img src="../img/c78_studio.jpg" alt="7.8 speakers set up in a yoga studio at a wellness center" loading="lazy"></button><figcaption><b>Wellness studio</b>Session setup in yoga studios at wellness centers</figcaption></figure>
+        <figure class="card land" style="--r:2.5deg;--y:8px"><button type="button" data-cap="Hotel spa · Spa leadership trying a session · Hong Kong"><img src="../img/c78_spa1_b.jpg" alt="Hotel spa manager sitting between 7.8 speakers in a treatment room in Hong Kong" loading="lazy"></button><figcaption><b>Hotel spa</b>Spa leadership trying a session · Hong Kong</figcaption></figure>
+        <figure class="card land" style="--r:-2.5deg;--y:0px"><button type="button" data-cap="Hotel spa · A second session in the treatment room · Hong Kong"><img src="../img/c78_spa2_b.jpg" alt="Guest seated between 7.8 speakers in a hotel spa treatment room in Hong Kong" loading="lazy"></button><figcaption><b>Hotel spa</b>A second session in the treatment room · Hong Kong</figcaption></figure>
+        <figure class="card land" style="--r:2deg;--y:8px"><button type="button" data-cap="Spa installation · Couples treatment room setup · Bali, Indonesia"><img src="../img/c78_spa_twin.jpg" alt="7.8 speakers set up between two massage beds in a spa in Bali, Indonesia" loading="lazy"></button><figcaption><b>Spa installation</b>Couples treatment room setup · Bali, Indonesia</figcaption></figure>
+        <figure class="card" style="--r:-3deg;--y:0px"><button type="button" data-cap="Spa installation · Speakers placed around the treatment bed · Bali, Indonesia"><img src="../img/c78_spa_room.jpg" alt="7.8 speakers positioned beside a spa treatment bed in Bali, Indonesia" loading="lazy"></button><figcaption><b>Spa installation</b>Speakers placed around the treatment bed · Bali, Indonesia</figcaption></figure>
+        <figure class="card" style="--r:2.5deg;--y:8px"><button type="button" data-cap="Spa team · Therapists experiencing a session · Bali, Indonesia"><img src="../img/c78_spa_team_b.jpg" alt="Spa therapists watching a colleague experience a 7.8 session in Bali, Indonesia" loading="lazy"></button><figcaption><b>Spa team</b>Therapists experiencing a session · Bali, Indonesia</figcaption></figure>
+        <figure class="card" style="--r:-2deg;--y:0px"><button type="button" data-cap="Grooming lounge · Trying a session myself during a treatment · Malaysia"><img src="../img/c78_groom_me.jpg" alt="Alex Salzman relaxing in a grooming chair during a 7.8 session" loading="lazy"></button><figcaption><b>Grooming lounge</b>Trying a session myself during a treatment · Malaysia</figcaption></figure>
+        <figure class="card" style="--r:3deg;--y:8px"><button type="button" data-cap="Grooming lounge · Setup around the treatment chair · Malaysia"><img src="../img/c78_groom2_b.jpg" alt="7.8 speakers set up around a grooming chair" loading="lazy"></button><figcaption><b>Grooming lounge</b>Setup around the treatment chair · Malaysia</figcaption></figure>
+        <figure class="card" style="--r:-2.5deg;--y:0px"><button type="button" data-cap="Wellness conference · An attendee trying a session · Da Nang, Vietnam"><img src="../img/c78_hotel1_b.jpg" alt="Attendee sitting between 7.8 speakers at a wellness conference in Da Nang, Vietnam" loading="lazy"></button><figcaption><b>Wellness conference</b>An attendee trying a session · Da Nang, Vietnam</figcaption></figure>
+        <figure class="card" style="--r:2deg;--y:8px"><button type="button" data-cap="Wellness conference · Another attendee, relaxed · Da Nang, Vietnam"><img src="../img/c78_hotel2_b.jpg" alt="Attendee relaxing between 7.8 speakers at a wellness conference in Da Nang, Vietnam" loading="lazy"></button><figcaption><b>Wellness conference</b>Another attendee, relaxed · Da Nang, Vietnam</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="block brandline">
+      <blockquote>The product became part of my story, and my story became part of how it sells.</blockquote>
+      <div>
+        <p>Rather than one-off promotion, I built <a href="https://www.sevenpoint8.com/" target="_blank" rel="noopener">7.8</a> into my personal brand. It travels with me, shows up in my content and is part of the experiences I share at events and venues.</p>
+        <p>That gives the company something an ad can't: a credible person using the product in real places, in front of the people most likely to buy it.</p>
+      </div>
+    </div>
+
+    <div class="cta">
+      <p>Have a product, venue or technology that deserves the same treatment across Asia-Pacific and the USA?</p>
+      <div><a class="btn" href="../index.html#collaborate">Collaborate with me</a><a class="btn ghost" href="https://www.sevenpoint8.com/" target="_blank" rel="noopener">Visit 7.8</a></div>
+    </div>
+  </article>
+
+  </main>
+
+<footer><div class="wrap">Quantum Salzman · <a href="../index.html">Interconnected personas</a></div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button type="button" aria-label="Close">×</button><div><img alt=""><p></p></div></div>
+<script>
+(function(){
+  var lb=document.getElementById('lb'), im=lb.querySelector('img'), cap=lb.querySelector('p');
+  document.addEventListener('click',function(e){ if(!e.target.closest('.gal')) return;
+    var b=e.target.closest('.gal button'); if(!b) return;
+    var i=b.querySelector('img'); im.src=i.src; im.alt=i.alt; cap.textContent=b.dataset.cap||''; lb.classList.add('on');
+  });
+  function close(){ lb.classList.remove('on'); }
+  lb.addEventListener('click',function(e){ if(e.target===lb||e.target.tagName==='BUTTON') close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
+</body>
+</html>
