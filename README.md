@@ -1,0 +1,21 @@
+# QuantumSalzman.com
+
+Static site: one page (`index.html`) plus images in `img/`. No build step.
+
+## Deploy on GitHub Pages
+1. Upload everything in this folder to the root of the repository (keep `index.html` and the `img/` folder together).
+2. In the repo: Settings → Pages → Source: "Deploy from a branch", branch `main`, folder `/ (root)`.
+3. Custom domain: enter `quantumsalzman.com`. A `CNAME` file containing the domain is already included.
+4. At the domain registrar, point DNS to GitHub Pages:
+   - A records for `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+   - CNAME for `www`: `<github-username>.github.io`
+5. After DNS resolves, tick "Enforce HTTPS".
+
+## Collaboration form (Formspree)
+Already connected: the form posts to `https://formspree.io/f/mqpqoypy`
+(form "Quantum Salzman Collaboration").
+If domain restriction is turned on in Formspree, add `quantumsalzman.com` to the allowed domains.
+
+## Notes
+- Fonts load from Google Fonts (Jost, Cormorant Garamond).
+- Personas open with hash links: `#explorer`, `#interviewer`, `#meeting`, `#product`, `#longevity`, `#sacred`, and `#collaborate` for the form.
