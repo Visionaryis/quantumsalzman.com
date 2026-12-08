@@ -19,3 +19,8 @@ If domain restriction is turned on in Formspree, add `quantumsalzman.com` to the
 ## Notes
 - Fonts load from Google Fonts (Jost, Cormorant Garamond).
 - Personas open with hash links: `#explorer`, `#interviewer`, `#meeting`, `#product`, `#longevity`, `#sacred`, and `#collaborate` for the form.
+
+## Wellness pages
+- `wellnesscasestudies/` — Wellness center collaborations case studies (EW Villa Medica, HOTSTONE, Nirvana Life).
+- `wellnesspartnerships/` (English) and `wellnesspartnerships/th/` (Thai) — wellness center partnership pages based on the one-pager, with an inquiry form posting to the same Formspree form.
+- Shared styles and scripts: `wellness.css`, `wellness.js`. The two partnership pages are generated from one template so the languages stay in sync.
