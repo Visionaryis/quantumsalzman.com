@@ -217,7 +217,7 @@
     .home { grid-template-columns:1fr; gap:.35rem; padding-top:2rem; }
     .intro { display:contents; }
     .intro .imark { order:1; width:64px; } .intro .q { order:2; } .intro .s { order:3; } .intro .role { order:4; margin:.8rem 0 .4rem; }
-    .stage { order:5; margin-bottom:1rem; } .focus { order:6; min-height:0; } .pro { order:7; margin-bottom:2rem; }
+    .stage { order:5; margin-bottom:1rem; } .focus { order:6; min-height:0; } .pro { order:7; margin-bottom:.5rem; } .ctry-home { order:8; margin-bottom:2rem; }
     #world { width:100%; } #wheel .lbl { font-size:20px; }
     .back .bl { display:none; } .back { padding:.45rem; }
   }
@@ -259,6 +259,7 @@
   .cerr { margin:0; color:#b3261e; font-size:14px; min-height:0; }
   .cok { margin:0; padding:12px 14px; border-radius:4px; background:#e3f1ec; color:#14523d; font-size:15px; }
   .tocollab { color:var(--ink); font-weight:500; text-underline-offset:4px; }
+  .ctry-home { margin-top:1rem; font-size:.9rem; color:var(--muted); } .ctry-home p { display:flex; gap:.6rem; align-items:flex-start; margin:.45rem 0; } .ctry-home b { color:var(--ink); font-weight:500; margin-right:.35rem; } .ctry-home a { color:var(--quantum-ink); text-underline-offset:4px; } .cflag { width:24px; height:16px; flex:0 0 auto; margin-top:.2rem; border-radius:2px; box-shadow:0 0 0 1px var(--hairline); }
   .pnav .collab-btn { margin-left:auto; flex:none; font:inherit; font-size:.8rem; font-weight:500; letter-spacing:.08em; text-transform:uppercase; background:var(--ink); color:var(--ground); border:0; border-radius:999px; padding:.55rem 1rem; min-height:40px; cursor:pointer; white-space:nowrap; }
   @media (max-width:860px) { .cwrap, .row2 { grid-template-columns:1fr; } .pnav .collab-btn { display:none; } }
 </style>
@@ -271,7 +272,8 @@
 <div class="q">quantum</div><div class="s">SALZMAN</div>
 <p class="role"><span class="nw">Interconnected personas</span><br><span class="nw">// connecting people and places</span></p>
 <div class="focus" id="focus"><h2 id="focusTitle">Six personas, one circle</h2><p id="focusText">Each persona flows into the next. Choose any of them to zoom in.</p></div>
-<p class="pro"><a class="tocollab" href="#collaborate">Collaborate with me</a> <span aria-hidden="true">·</span> <a class="tocollab" href="audiowellnesscasestudy/index.html">Audio wellness case study</a> <span aria-hidden="true">·</span> <a class="tocollab" href="wellnesscasestudies/index.html">Wellness center case studies</a> <span aria-hidden="true">·</span> <a class="tocollab" href="wellnesspartnerships/index.html">Wellness partnerships</a> <span aria-hidden="true">·</span> <a class="tocollab" href="wellnesspartnerships/th/index.html" lang="th">ไทย</a></p>
+<p class="pro"><a class="tocollab" href="#collaborate">Collaborate with me</a> <span aria-hidden="true">·</span> <a class="tocollab" href="audiowellnesscasestudy/index.html">Audio wellness case study</a> <span aria-hidden="true">·</span> <a class="tocollab" href="wellnesscasestudies/index.html">Wellness center case studies</a> <span aria-hidden="true">·</span> <a class="tocollab" href="wellnesspartnerships/index.html">Wellness partnerships</a> <span aria-hidden="true">·</span> <a class="tocollab" href="venuepartnerships/index.html">Hotel &amp; venue partnerships</a></p>
+<div class="ctry-home" aria-label="Partnerships by country"><p><svg class="cflag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#A51931"/><rect y="3.33" width="30" height="13.34" fill="#F4F5F8"/><rect y="6.67" width="30" height="6.66" fill="#2D2A4A"/></svg><span><b>Thailand partnerships</b> <a href="wellnesspartnerships/th/index.html" lang="th" hreflang="th">Wellness centers</a> <span aria-hidden="true">·</span> <a href="venuepartnerships/th/index.html" lang="th" hreflang="th">Hotels, restaurants &amp; venues</a></span></p><p><svg class="cflag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="10" fill="#CE1126"/><rect y="10" width="30" height="10" fill="#F4F5F8"/></svg><span><b>Indonesia partnerships</b> <a href="wellnesspartnerships/id/index.html" lang="id" hreflang="id">Wellness centers</a> <span aria-hidden="true">·</span> <a href="venuepartnerships/id/index.html" lang="id" hreflang="id">Hotels, restaurants &amp; venues</a></span></p></div>
 </div>
 <div class="stage"><div id="world"><svg id="wheel" viewBox="0 0 1000 1000" role="group" aria-label="Six personas in a circle"></svg></div><p class="hint">Select a persona to zoom in</p></div>
 </main>

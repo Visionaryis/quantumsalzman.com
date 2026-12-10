@@ -23,4 +23,7 @@ If domain restriction is turned on in Formspree, add `quantumsalzman.com` to the
 ## Wellness pages
 - `wellnesscasestudies/` — Wellness center collaborations case studies (EW Villa Medica, HOTSTONE, Nirvana Life).
 - `wellnesspartnerships/` (English) and `wellnesspartnerships/th/` (Thai) — wellness center partnership pages based on the one-pager, with an inquiry form posting to the same Formspree form.
+- `wellnesspartnerships/id/` — Indonesian (Bahasa Indonesia) wellness partnership page.
+- `venuepartnerships/` (English), `venuepartnerships/th/` (Thai) and `venuepartnerships/id/` (Indonesian) — hotel, restaurant and venue partnership pages built on the Google reviews one-pager.
+- Every partnership page ends with "Partnerships by country" (Thailand and Indonesia, with flags); the home page carries the same links under the intro.
 - Shared styles and scripts: `wellness.css`, `wellness.js`. The two partnership pages are generated from one template so the languages stay in sync.
