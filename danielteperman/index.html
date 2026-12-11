@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en" data-look="journal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel's Studio</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Caveat:wght@500;700&family=Comic+Neue:wght@400;700&family=Fraunces:opsz,wght@9..144,500;9..144,800&family=Kalam:wght@400;700&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: proud, playful, a real artist's portfolio — Daniel's work is the star.
+   IDEA: three "covers" for one body of work — explorer's field journal, monster comic, dino museum hall.
+   PICTURE: the hero is Daniel's own giant pencil T-rex, framed differently by each look.
+   COLOUR and TYPE: journal = kraft paper + graphite + jungle green, Caveat/Kalam; comic = white, ink black, hazard yellow, red, Bangers; museum = deep fern green + bone + brass, Fraunces.
+   LAYOUT: sticky nav, hero, stories (3 sagas), drawings wall, videos, about the artist, footer. */
+:root{color-scheme:light dark;--bg:light-dark(#efe4cf,#23211c);--card:light-dark(#fbf6ea,#2f2c25);--ink:light-dark(#2a2722,#ece4d2);--soft:light-dark(#6b6355,#b3a993);--acc:light-dark(#2f6b3a,#8fcf8a);--acc2:light-dark(#b8442c,#f08a6c);--line:light-dark(#2a2722,#ece4d2);--hd:'Caveat',cursive;--bd:'Kalam',cursive;--r:6px;--sh:3px 5px 0 rgba(0,0,0,.12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+[data-look=comic]{--bg:light-dark(#fff8d6,#121a2e);--card:light-dark(#fff,#1c2642);--ink:light-dark(#111,#f4f1e6);--soft:light-dark(#444,#c3c8d8);--acc:light-dark(#e3241b,#ff5a4f);--acc2:light-dark(#1d4fd8,#ffd23f);--line:light-dark(#111,#f4f1e6);--hd:'Bangers',system-ui;--bd:'Comic Neue',system-ui;--r:2px;--sh:6px 6px 0 var(--line)}
+[data-look=museum]{color-scheme:dark;--bg:#14261d;--card:#1c3328;--ink:#efe7d4;--soft:#b9b29d;--acc:#d2a85a;--acc2:#e9d9b0;--line:#d2a85a;--hd:'Fraunces',Georgia,serif;--bd:'Work Sans',system-ui;--r:2px;--sh:0 18px 40px rgba(0,0,0,.35)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--bd);overflow-x:clip;transition:background .3s}
+[data-look=journal] body{background-image:radial-gradient(light-dark(rgba(80,60,30,.07),rgba(255,255,255,.03)) 1px,transparent 1px);background-size:6px 6px}
+[data-look=comic] body{background-image:radial-gradient(light-dark(rgba(227,36,27,.13),rgba(255,210,63,.07)) 1.6px,transparent 1.8px);background-size:14px 14px}
+h1,h2,h3{font-family:var(--hd);line-height:1.05;margin:0 0 .3em;text-wrap:balance;font-weight:700}
+[data-look=comic] h1,[data-look=comic] h2,[data-look=comic] h3{font-weight:400;letter-spacing:.02em}
+img{max-width:100%;display:block}
+a{color:var(--acc)}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.sec-h{font-size:clamp(34px,5vw,52px);display:flex;align-items:center;gap:14px}.sec-h svg{width:clamp(40px,5vw,54px);height:auto;flex:none;color:var(--acc)}
+.alt{background:light-dark(rgba(0,0,0,.045),rgba(255,255,255,.04));border-block:2px solid var(--line)}
+[data-look=museum] .alt{background:#10201a;border-color:rgba(210,168,90,.4)}
+.slot{border:2px dashed var(--soft);border-radius:var(--r);color:var(--soft);display:grid;place-items:center;text-align:center;padding:20px;font-weight:700}.lede{color:var(--soft);max-width:62ch;margin:0 0 28px}
+button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.style-bar{background:var(--ink);color:var(--bg);font:600 14px/1.3 'Work Sans',system-ui;padding:8px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.style-bar span{opacity:.8}
+.style-bar button{background:transparent;color:inherit;border:1.5px solid currentColor;border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px}
+.style-bar button[aria-pressed=true]{background:var(--bg);color:var(--ink)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line);padding:10px max(5vw,16px)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
+nav .logo{font:700 30px/1 var(--hd);color:var(--ink);text-decoration:none;margin-right:auto}
+[data-look=comic] nav .logo{font-weight:400;color:var(--acc)}
+nav a.l{color:var(--ink);text-decoration:none;font-weight:700;padding:8px 2px}
+nav a.l:hover{color:var(--acc)}
+</style>
+<div class="style-bar" role="group" aria-label="Choose a look for the site">
+  <span>Try a look:</span>
+  <button data-set="journal" aria-pressed="true">Explorer's journal</button>
+  <button data-set="comic" aria-pressed="false">Monster comic</button>
+  <button data-set="museum" aria-pressed="false">Dino museum</button>
+</div>
+<nav><div class="wrap">
+  <a class="logo" href="#top">Daniel's Studio</a>
+  <a class="l" href="#stories">Stories</a><a class="l" href="#drawings">Drawings</a><a class="l" href="#lego">Lego</a><a class="l" href="#music">Music</a><a class="l" href="#videos">Videos</a><a class="l" href="#about">About</a>
+</div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(52px,8vw,96px);margin-bottom:.15em}
+[data-look=museum] .hero h1{font-weight:800}
+.hero .kicker{font:700 22px/1.2 var(--hd);color:var(--acc2);margin:0 0 6px}
+[data-look=comic] .hero .kicker{display:inline-block;background:var(--acc2);color:#fff;padding:4px 12px;transform:rotate(-2deg);font-weight:400}
+[data-look=comic][data-theme=dark] .hero .kicker{color:#111}
+[data-look=museum] .hero .kicker{font:600 14px/1.2 'Work Sans';color:var(--acc);border-top:1px solid var(--acc);padding-top:10px;display:inline-block}
+.hero p{font-size:19px;max-width:44ch}
+.jump{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px;max-width:460px}
+.jump a{background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:12px 16px;box-shadow:var(--sh);color:var(--soft);text-decoration:none;font-size:15px;transition:transform .2s}
+.jump a:hover{transform:translateY(-3px)}
+.jump b{display:block;font:700 30px/1 var(--hd);color:var(--acc)}
+[data-look=comic] .jump b{font-weight:400}
+.frame{position:relative;background:#fff;padding:14px;border-radius:var(--r);box-shadow:var(--sh);border:2px solid var(--line);transform:rotate(1.5deg)}
+.frame img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 12%;filter:contrast(1.15)}
+[data-look=journal] .frame::before,[data-look=journal] .frame::after{content:"";position:absolute;width:110px;height:30px;background:rgba(214,196,140,.75);top:-12px;left:18px;transform:rotate(-8deg)}
+[data-look=journal] .frame::after{left:auto;right:18px;transform:rotate(7deg)}
+[data-look=comic] .frame{transform:rotate(-1.5deg);border-width:4px;padding:0}
+[data-look=comic] .frame::after{content:"ROAAAR!";position:absolute;right:-10px;top:-22px;font:400 34px/1 'Bangers';background:var(--acc2);color:#fff;padding:8px 14px;border:3px solid #111;transform:rotate(8deg)}
+[data-look=museum] .frame{transform:none;border:10px solid #8a6a32;outline:2px solid var(--acc);outline-offset:-18px;padding:26px;background:#f3ecdc}
+.cap{font:400 15px/1.3 var(--hd);color:#555;margin:8px 4px 0}
+[data-look=comic] .cap{display:none}
+[data-look=museum] .cap{font:500 13px/1.4 'Work Sans';color:#5b5240}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band" id="top"><div class="wrap hero">
+  <div>
+    <p class="kicker">Author · Illustrator · World-builder</p>
+    <h1>Daniel's Studio</h1>
+    <p>Stories, drawings, Lego builds and music. Welcome to everything Daniel invents, writes, draws, builds and plays.</p>
+    <div class="jump"><a href="#stories"><b>Stories</b>3 sagas</a><a href="#drawings"><b>Drawings</b>Pencil art</a><a href="#lego"><b>Lego</b>Builds</a><a href="#music"><b>Music</b>Songs</a></div>
+  </div>
+  <figure class="frame" style="margin:0">
+    <img src="img/drawing-tank-battle.jpg" alt="Daniel's pencil drawing of a giant spiky dinosaur towering over tanks, a pterosaur and small creatures in battle" data-full>
+    <figcaption class="cap">"Tank Battle": pencil on paper, by Daniel</figcaption>
+  </figure>
+</div></header>
+
+<style>
+.stories{display:grid;gap:clamp(26px,3vw,40px)}
+.story{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:clamp(14px,2vw,22px);box-shadow:var(--sh)}
+.story:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.story:nth-child(even) .pic{order:2}
+.story .pic{cursor:zoom-in;border:0;padding:0;background:none;border-radius:var(--r);overflow:hidden}
+.story .pic img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .4s}.story .pic:hover img{transform:scale(1.03)}
+.story h3{font-size:clamp(32px,4vw,44px)}
+.tag{display:inline-block;font:700 13px/1 'Work Sans',system-ui;padding:6px 10px;border-radius:999px;background:var(--acc);color:var(--card);margin-bottom:10px}
+[data-look=museum] .tag{background:none;color:var(--acc);border:1px solid var(--acc);border-radius:0}
+.story ol{margin:10px 0 0;padding-left:1.3em;color:var(--soft);font-size:15.5px}.story li{margin:2px 0}
+[data-look=museum] .story{border:1px solid rgba(210,168,90,.45)}
+@media(max-width:760px){.story,.story:nth-child(even){grid-template-columns:minmax(0,1fr)}.story:nth-child(even) .pic{order:0}}
+</style>
+<section class="band" id="stories"><div class="wrap">
+  <h2 class="sec-h"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M6 10c7-2 13-1 18 3 5-4 11-5 18-3v28c-7-2-13-1-18 3-5-4-11-5-18-3z"/><path d="M24 13v28"/></svg>Stories</h2>
+  <p class="lede">Each saga is planned chapter by chapter. Tap a story chart to see it full size.</p>
+  <div class="stories" id="storyList"></div>
+</div></section>
+
+<style>
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px}
+.art{background:#fff;color:#222;border:2px solid var(--line);border-radius:var(--r);padding:12px 12px 6px;box-shadow:var(--sh);cursor:zoom-in;text-align:left;font:inherit}
+.art:nth-child(odd){transform:rotate(-1.2deg)}.art:nth-child(even){transform:rotate(1deg)}
+[data-look=museum] .art{transform:none;background:#f3ecdc;border:8px solid #8a6a32}
+.art img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:contrast(1.15)}
+.art span{display:block;font:700 20px/1.2 var(--hd);padding:8px 2px 4px}
+[data-look=comic] .art span{font-weight:400}
+[data-look=museum] .art span{font:600 15px/1.3 'Work Sans';color:#3c3424}
+.art.add{display:grid;place-items:center;min-height:260px;background:transparent;color:var(--soft);border-style:dashed;cursor:default;transform:none;text-align:center;padding:20px}
+</style>
+<section class="band alt" id="drawings"><div class="wrap">
+  <h2 class="sec-h"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M34 5l9 9-25 25-11 2 2-11z"/><path d="M29 10l9 9"/></svg>Drawings</h2>
+  <p class="lede">Straight from the sketchbook, in pencil.</p>
+  <div class="wall" id="wall"></div>
+</div></section>
+
+<style>
+.bricks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:26px}
+.brick{position:relative;border-radius:8px;padding:14px;margin-top:14px;background:var(--b);box-shadow:inset 0 -8px 0 rgba(0,0,0,.18),var(--sh)}
+.brick::before{content:"";position:absolute;left:14px;right:14px;top:-14px;height:16px;background:radial-gradient(circle at 50% 60%,var(--b) 0 11px,transparent 12px) 0 0/44px 16px repeat-x;filter:brightness(1.08)}
+.brick .slot{aspect-ratio:4/3;background:rgba(255,255,255,.85);color:#555;border-color:#999}
+.brick p{margin:10px 2px 0;color:#fff;font:700 20px/1.2 var(--hd);text-shadow:0 1px 0 rgba(0,0,0,.25)}
+[data-look=comic] .brick p{font-weight:400}
+</style>
+<section class="band" id="lego"><div class="wrap">
+  <h2 class="sec-h"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="18" width="38" height="22" rx="2"/><rect x="10" y="10" width="10" height="8" rx="1"/><rect x="28" y="10" width="10" height="8" rx="1"/></svg>Lego creations</h2>
+  <p class="lede">Ships, forts, tanks and dinosaur hideouts, built brick by brick.</p>
+  <div class="bricks">
+    <div class="brick" style="--b:#d0312d"><div class="slot">Photo of a Lego build</div><p>Build name</p></div>
+    <div class="brick" style="--b:#1e5bc6"><div class="slot">Photo of a Lego build</div><p>Build name</p></div>
+    <div class="brick" style="--b:#f2b705"><div class="slot">Photo of a Lego build</div><p>Build name</p></div>
+  </div>
+</div></section>
+
+<style>
+.tracks{display:grid;gap:14px;max-width:820px}
+.track{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;background:var(--card);border:2px solid var(--line);border-radius:var(--r);padding:14px 18px;box-shadow:var(--sh)}
+.disc{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle,var(--acc) 0 9px,var(--card) 10px 12px,#1a1a1a 13px 100%);box-shadow:inset 0 0 0 3px #333,inset 0 0 0 9px #222,inset 0 0 0 10px #444}
+.track h3{font-size:28px;margin:0}.track span{color:var(--soft);font-size:15px}
+.eq{display:flex;gap:4px;align-items:flex-end;height:22px;margin-top:6px}.eq i{width:5px;background:var(--acc2);border-radius:2px;animation:eq 1.1s ease-in-out infinite alternate}
+.eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.4s}.eq i:nth-child(4){animation-delay:.6s}.eq i:nth-child(5){animation-delay:.3s}
+@keyframes eq{from{height:4px}to{height:22px}}
+</style>
+<section class="band alt" id="music"><div class="wrap">
+  <h2 class="sec-h"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><path d="M18 36V9l24-5v27"/><circle cx="12" cy="36" r="6"/><circle cx="36" cy="31" r="6"/><path d="M18 17l24-5"/></svg>Music</h2>
+  <p class="lede">Songs and musical creations by Daniel. Press play to listen.</p>
+  <div class="tracks">
+    <div class="track"><div class="disc"></div><div><h3>Song title</h3><span>Recording coming soon</span><div class="eq"><i></i><i></i><i></i><i></i><i></i></div></div></div>
+    <div class="track"><div class="disc"></div><div><h3>Song title</h3><span>Recording coming soon</span><div class="eq"><i></i><i></i><i></i><i></i><i></i></div></div></div>
+  </div>
+</div></section>
+
+<style>
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:24px}
+.vid{background:var(--card);border:2px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+.vid .screen{aspect-ratio:16/9;display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--bg) 0 14px,var(--card) 14px 28px);color:var(--soft);font:700 26px/1 var(--hd)}
+.vid .screen b{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--acc);color:var(--card);font-size:24px;margin:0 auto 10px}
+.vid video{width:100%;aspect-ratio:16/9;background:#000;display:block}
+.vid p{margin:0;padding:12px 16px;font-weight:700}
+</style>
+<section class="band" id="videos"><div class="wrap">
+  <h2 class="sec-h"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="30" height="26" rx="3"/><path d="M34 21l10-6v18l-10-6z"/></svg>Videos</h2>
+  <p class="lede">Story readings, behind-the-drawing clips and more, coming soon.</p>
+  <div class="vids">
+    <div class="vid"><div class="screen"><div><b>▶</b>Coming soon</div></div><p>Video one</p></div>
+    <div class="vid"><div class="screen"><div><b>▶</b>Coming soon</div></div><p>Video two</p></div>
+  </div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 55%;border-radius:var(--r);border:2px solid var(--line);box-shadow:var(--sh)}
+[data-look=journal] .about img{transform:rotate(-2deg);border:12px solid #fff;outline:2px solid var(--line)}
+.about blockquote{margin:18px 0 0;padding:14px 18px;border-left:5px solid var(--acc);background:var(--card);font:700 24px/1.25 var(--hd);border-radius:var(--r)}
+[data-look=comic] .about blockquote{font-weight:400;border:3px solid var(--line);border-radius:24px;position:relative}
+.sample{font:13px/1.4 'Work Sans',system-ui;color:var(--soft);margin-top:10px}
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}.about img{max-width:420px}}
+footer{border-top:2px solid var(--line);padding:28px max(5vw,16px);color:var(--soft);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<section class="band alt" id="about"><div class="wrap about">
+  <img src="img/daniel.jpg" alt="Daniel smiling on a misty forest trail in a gray puffer jacket and red scarf">
+  <div>
+    <h2 class="sec-h">Meet the artist</h2>
+    <p>Daniel is happiest outdoors, whether he's tramping through the woods or dreaming up the next island full of dinosaurs. Every story starts with a pencil sketch, then grows into chapters, maps and battle plans. When he's not drawing, he's building with Lego or making music.</p>
+    <blockquote>A favorite quote from Daniel goes here.</blockquote>
+    <p class="sample">Sample text: swap in Daniel's own words.</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Daniel's Studio. All stories, drawings, builds and music by Daniel.</span><a href="#top">Back to top ↑</a></div></footer>
+
+<style>
+.lb{position:fixed;inset:0;z-index:20;background:rgba(10,10,10,.88);display:none;place-items:center;padding:16px}
+.lb.on{display:grid}.lb img{max-height:86vh;width:auto;max-width:100%;background:#fff;border-radius:4px}
+.lb p{color:#fff;text-align:center;margin:10px 0 0;font:600 15px 'Work Sans',system-ui}
+.lb button{position:absolute;top:12px;right:12px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#111;font-size:24px}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Full size image"><button aria-label="Close">×</button><figure style="margin:0"><img alt=""><p></p></figure></div>
+
+<script>
+{
+const stories=[
+ {img:'img/saga.jpg',tag:'Dinosaur epic',t:"Daniel's Dinosaur Saga",d:"Area 51 orders every dinosaur wiped out. What follows: mosasaur ambushes, a jungle war, a volcanic eruption, and in the end an ecological rebirth of more than a million dinosaurs.",ch:['Phase 1: Extermination and arrival','Phase 2: Wilderness chaos and cataclysm','Phase 3: Devastation and ecological rebirth']},
+ {img:'img/adventure.jpg',tag:'Survival adventure',t:"Daniel's Dinosaur Adventure",d:"A shipwreck strands Robbie and the twins on a volcanic island. They build shelters, survive the night, and escape when a T-Rex holds off an Allosaurus.",ch:['Introduction: The initial shipwreck','A spoiled vacation','Let’s build a treehouse','Night in the stone fort','The grand escape']},
+ {img:'img/timmy.jpg',tag:'Monster war · 13 chapters',t:"Blood Timmy's War",d:"A monster clan rises under Blood Timmy, complete with a tree beast, a shadow dragon and a mythic horde, until the humans strike back.",ch:['Act I: The monster clan rises (chapters 1–7)','Act II: Human counterattack and downfall (chapters 8–13)']}
+];
+const art=[
+ {img:'img/drawing-tank-battle.jpg',t:'Tank Battle'},
+ {img:'img/drawing-ship.jpg',t:'Dino on the Cargo Ship'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('storyList').innerHTML=stories.map(s=>`<article class="story"><button class="pic" data-src="${s.img}" data-cap="${esc(s.t)}" aria-label="Open ${esc(s.t)} story chart full size"><img src="${s.img}" alt="Story chart for ${esc(s.t)}" loading="lazy"></button><div><span class="tag">${esc(s.tag)}</span><h3>${esc(s.t)}</h3><p>${esc(s.d)}</p><ol>${s.ch.map(c=>`<li>${esc(c)}</li>`).join('')}</ol></div></article>`).join('');
+document.getElementById('wall').innerHTML=art.map(a=>`<button class="art" data-src="${a.img}" data-cap="${esc(a.t)}"><img src="${a.img}" alt="Daniel's pencil drawing: ${esc(a.t)}" loading="lazy"><span>${esc(a.t)}</span></button>`).join('')+`<div class="art add">More drawings coming soon</div>`;
+const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');
+const open=(src,cap)=>{li.src=src;li.alt=cap;lp.textContent=cap;lb.classList.add('on');lb.querySelector('button').focus()};
+const close=()=>lb.classList.remove('on');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-src]');if(b){open(b.dataset.src,b.dataset.cap);return}
+ const h=e.target.closest('[data-full]');if(h){open(h.src,'Tank Battle');return}
+ if(lb.classList.contains('on')&&(e.target===lb||e.target.closest('.lb button')))close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+const root=document.documentElement,btns=document.querySelectorAll('[data-set]');
+const setLook=v=>{root.dataset.look=v;btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===v));try{localStorage.setItem('dlook',v)}catch(_){}};
+btns.forEach(b=>b.addEventListener('click',()=>setLook(b.dataset.set)));
+try{const s=localStorage.getItem('dlook');if(s)setLook(s)}catch(_){}
+}
+</script>
+</body>
+</html>

@@ -27,3 +27,6 @@ If domain restriction is turned on in Formspree, add `quantumsalzman.com` to the
 - `venuepartnerships/` (English), `venuepartnerships/th/` (Thai) and `venuepartnerships/id/` (Indonesian) — hotel, restaurant and venue partnership pages built on the Google reviews one-pager.
 - Every partnership page ends with "Partnerships by country" (Thailand and Indonesia, with flags); the home page carries the same links under the intro.
 - Shared styles and scripts: `wellness.css`, `wellness.js`. The two partnership pages are generated from one template so the languages stay in sync.
+
+## Unlisted pages
+- `danielteperman/` — placeholder portfolio site for Daniel (stories, drawings, Lego, music, videos). Intentionally not linked from the home page and marked `noindex`; reach it at quantumsalzman.com/danielteperman.
