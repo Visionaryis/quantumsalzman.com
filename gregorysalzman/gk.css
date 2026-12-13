@@ -1,0 +1,25 @@
+/* Garden of Knowledge: circle-to-page transitions, after the quantumsalzman.com orbit */
+.gk-iris { position: fixed; inset: 0; z-index: 9998; pointer-events: none; }
+html.gk-veil body::before { content: ""; position: fixed; inset: 0; z-index: 9999; background: var(--gk-veil); pointer-events: none; transition: opacity .55s ease; }
+html.gk-veil.gk-settled body::before { opacity: 0; }
+.gk-world { transition: transform .85s cubic-bezier(.7, 0, .2, 1), opacity .85s ease; }
+.gk-world.gk-zoomed { opacity: 0; }
+[data-ring] { cursor: pointer; outline: none; transition: fill .25s ease, stroke .25s ease, stroke-width .25s ease; }
+[data-ring]:focus-visible { stroke: #FFFFFF !important; stroke-width: 3 !important; }
+
+/* the colour bar across the top of each circle page */
+.gk-bar { position: sticky; top: 0; z-index: 50; display: flex; align-items: center; gap: 12px; padding: 8px clamp(16px, 3vw, 40px); background: #1C261F; border-bottom: 1px solid #34433A; font-family: Inter, system-ui, sans-serif; }
+.gk-bar .gk-back { display: inline-flex; align-items: center; gap: 9px; min-height: 44px; padding: 0 14px 0 8px; border: 1px solid #3A4A3F; border-radius: 999px; color: #ECEEE4; text-decoration: none; font-size: 14px; white-space: nowrap; }
+.gk-bar .gk-back:hover { border-color: #C9DBA9; color: #FFFFFF; }
+.gk-mini { width: 26px; height: 26px; flex: none; border-radius: 50%; background: conic-gradient(#8A7CC0, #5E93C9, #C9A227, #D07F45, #C25D69, #6FA35A, #C08B5E, #4BA3A5, #8A7CC0); -webkit-mask: radial-gradient(circle, transparent 6px, #000 7px); mask: radial-gradient(circle, transparent 6px, #000 7px); }
+.gk-spec { display: flex; gap: 2px; flex: 1; overflow-x: auto; scrollbar-width: none; }
+.gk-spec::-webkit-scrollbar { display: none; }
+.gk-bar .gk-spec a { position: relative; flex: 1 0 auto; display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 12px 6px; color: #A3AD9F; text-decoration: none; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; }
+.gk-bar .gk-spec a::after { content: ""; position: absolute; left: 4px; right: 4px; bottom: 4px; height: 4px; border-radius: 2px; background: var(--sc); opacity: .45; transition: opacity .2s, height .2s; }
+.gk-bar .gk-spec a:hover { color: #ECEEE4; }
+.gk-bar .gk-spec a:hover::after { opacity: .85; }
+.gk-bar .gk-spec a[aria-current="page"] { color: #FFFFFF; font-weight: 600; }
+.gk-bar .gk-spec a[aria-current="page"]::after { opacity: 1; height: 6px; }
+.gk-band { height: 6px; background: var(--gk-c); }
+@media (max-width: 640px) { .gk-bar .gk-back .gk-bl { display: none; } .gk-bar .gk-back { padding: 0 9px; } }
+@media (prefers-reduced-motion: reduce) { .gk-world, [data-ring], html.gk-veil body::before { transition: none !important; } }

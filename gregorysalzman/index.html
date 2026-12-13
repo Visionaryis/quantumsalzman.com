@@ -6,6 +6,8 @@
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
 <title>Gregory Salzman — Garden of Knowledge</title>
+<link rel="stylesheet" href="gk.css">
+<script src="gk.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&amp;family=Inter:wght@400;500;600&amp;family=Caveat:wght@500&amp;display=swap" rel="stylesheet">
 <style>
@@ -43,14 +45,14 @@ button{font:inherit}
 </div>
 <div style="flex: 1 1 460px; min-width: 0; display: flex; justify-content: center">
 <svg viewBox="0 0 520 520" style="width: 100%; max-width: 520px; height: auto" aria-hidden="true">
-<circle cx="260" cy="260" r="250" data-ring="7" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
-<circle cx="260" cy="260" r="220" data-ring="6" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
-<circle cx="260" cy="260" r="190" data-ring="5" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
-<circle cx="260" cy="260" r="160" data-ring="4" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
-<circle cx="260" cy="260" r="130" data-ring="3" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
-<circle cx="260" cy="260" r="100" data-ring="2" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
-<circle cx="260" cy="260" r="70" data-ring="1" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
-<circle cx="260" cy="260" r="40" data-ring="0" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
+<circle cx="260" cy="260" r="250" data-ring="7" tabindex="0" role="link" aria-label="Open the Community circle" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
+<circle cx="260" cy="260" r="220" data-ring="6" tabindex="0" role="link" aria-label="Open the Family circle" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
+<circle cx="260" cy="260" r="190" data-ring="5" tabindex="0" role="link" aria-label="Open the Garden circle" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
+<circle cx="260" cy="260" r="160" data-ring="4" tabindex="0" role="link" aria-label="Open the Art circle" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
+<circle cx="260" cy="260" r="130" data-ring="3" tabindex="0" role="link" aria-label="Open the Food circle" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
+<circle cx="260" cy="260" r="100" data-ring="2" tabindex="0" role="link" aria-label="Open the Body circle" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
+<circle cx="260" cy="260" r="70" data-ring="1" tabindex="0" role="link" aria-label="Open the Spirit circle" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
+<circle cx="260" cy="260" r="40" data-ring="0" tabindex="0" role="link" aria-label="Open the Belief circle" style="cursor: pointer; transition: fill 0.2s ease, stroke 0.2s ease"></circle>
 <g font-family="Inter, sans-serif" font-size="10" letter-spacing="2" text-anchor="middle" pointer-events="none">
 <text x="260" y="264" data-label="0" font-weight="600">BELIEF</text>
 <text x="260" y="208" data-label="1">SPIRIT</text>
@@ -170,7 +172,10 @@ button{font:inherit}
   var rings = document.querySelectorAll('[data-ring]');
   rings.forEach(function (c) {
     var i = +c.getAttribute('data-ring');
-    c.addEventListener('click', function () { picked = i; render(); });
+    c.addEventListener('click', function (e) { openRing(i, e); });
+    c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openRing(i, null); } });
+    c.addEventListener('focus', function () { hover = i; render(); });
+    c.addEventListener('blur', function () { hover = -1; render(); });
     c.addEventListener('mouseenter', function () { hover = i; render(); });
     c.addEventListener('mouseleave', function () { hover = -1; render(); });
   });
@@ -182,11 +187,13 @@ button{font:inherit}
     });
     rings.forEach(function (c) {
       var i = +c.getAttribute('data-ring'), sel = i === picked, hov = i === hover, f, s, w;
-      if (i === 0) { f = sel ? '#A9C08A' : (hov ? '#C9DBA9' : '#7E8F7C'); s = hov ? '#E6F0D2' : 'none'; w = hov ? 2 : 0; }
-      else { f = sel ? '#33463A' : (hov ? '#2B3A30' : '#1C261F'); s = hov ? '#C9DBA9' : (sel ? '#A9C08A' : '#4A5A4C'); w = sel ? 3 : (hov ? 2 : 1); }
-      c.setAttribute('fill', f); c.setAttribute('stroke', s); c.setAttribute('stroke-width', w);
+      var col = GK.colors[GK.order[i]], fo;
+      if (i === 0) { f = col; fo = hov || sel ? 1 : 0.85; s = hov ? '#FFFFFF' : 'none'; w = hov ? 2 : 0; }
+      else { f = col; fo = hov ? 0.22 : (sel ? 0.14 : 0); s = col; w = hov ? 3.5 : (sel ? 3 : 1.5); }
+      c.setAttribute('fill', i === 0 ? f : (fo ? f : '#1C261F')); c.setAttribute('fill-opacity', i === 0 ? fo : (fo || 1)); c.setAttribute('stroke', s); c.setAttribute('stroke-width', w);
+      c.setAttribute('stroke-opacity', hov || sel ? 1 : 0.6);
       var t = document.querySelector('[data-label="' + i + '"]');
-      t.setAttribute('fill', i === 0 ? '#1C261F' : (sel || hov ? '#FFFFFF' : '#C8CDBF'));
+      t.setAttribute('fill', i === 0 ? '#FFFFFF' : (sel || hov ? '#FFFFFF' : '#C8CDBF'));
     });
     document.querySelectorAll('[data-sel]').forEach(function (el) { el.textContent = d[el.getAttribute('data-sel')]; });
     var a = document.getElementById('sel-link');
@@ -206,7 +213,47 @@ button{font:inherit}
       fig.appendChild(img); fig.appendChild(cap); box.appendChild(fig);
     });
   }
+  var world = document.querySelector('svg[aria-hidden="true"]') || rings[0].ownerSVGElement;
+  world.classList.add('gk-world');
+  function ringPoint(i) {
+    var t = document.querySelector('[data-label="' + i + '"]').getBoundingClientRect();
+    return [t.left + t.width / 2, t.top + t.height / 2];
+  }
+  function zoom(x, y, on, instant) {
+    var r = world.getBoundingClientRect();
+    if (instant) world.style.transition = 'none';
+    world.style.transformOrigin = (x - r.left) + 'px ' + (y - r.top) + 'px';
+    world.getBoundingClientRect();
+    if (on) { world.style.transform = 'scale(4.2)'; world.classList.add('gk-zoomed'); }
+    else { world.style.transform = ''; world.classList.remove('gk-zoomed'); }
+    if (instant) { world.getBoundingClientRect(); world.style.transition = ''; }
+  }
+  var busy = false;
+  function openRing(i, e) {
+    if (busy) return; busy = true;
+    var p = e && (e.clientX || e.clientY) ? [e.clientX, e.clientY] : ringPoint(i);
+    hover = i; render();
+    if (!GK.reduce) zoom(p[0], p[1], true);
+    GK.go(GK.order[i], p[0], p[1], 180);
+  }
   render();
+  // Back from a circle page: the colour closes into its ring while the circles zoom back out.
+  if (GK.back && GK.back.i >= 0) {
+    var bi = GK.back.i, q = ringPoint(bi), c = GK.colors[GK.order[bi]];
+    zoom(q[0], q[1], true, true);
+    var d = document.createElement('div');
+    d.className = 'gk-iris'; d.style.background = c;
+    d.style.clipPath = 'circle(' + GK.maxR(q[0], q[1]) + 'px at ' + q[0] + 'px ' + q[1] + 'px)';
+    document.body.appendChild(d);
+    document.documentElement.classList.remove('gk-veil');
+    d.getBoundingClientRect();
+    requestAnimationFrame(function () {
+      d.style.transition = 'clip-path 700ms cubic-bezier(.7,0,.2,1)';
+      d.style.clipPath = 'circle(0px at ' + q[0] + 'px ' + q[1] + 'px)';
+      setTimeout(function () { zoom(q[0], q[1], false); }, 150);
+      setTimeout(function () { d.remove(); rings.forEach(function (r) { if (+r.getAttribute('data-ring') === bi) r.focus({ preventScroll: true }); }); }, 740);
+    });
+  }
 })();
 </script>
 </body>
