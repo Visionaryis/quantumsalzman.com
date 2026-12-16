@@ -30,3 +30,8 @@ If domain restriction is turned on in Formspree, add `quantumsalzman.com` to the
 
 ## Unlisted pages
 - `danielteperman/` — placeholder portfolio site for Daniel (stories, drawings, Lego, music, videos). Intentionally not linked from the home page and marked `noindex`; reach it at quantumsalzman.com/danielteperman.
+
+## Tip jar (Stripe)
+- The home page has a "Tip jar" section (`#tip`) and a "Tip jar" link under the intro. Persona panels show a "Tip" button next to Collaborate once the link is live.
+- To go live, replace `https://buy.stripe.com/REPLACE_WITH_STRIPE_TIP_LINK` in `index.html` (the `#tipbtn` link) with the Stripe Payment Link. Until then the button shows a "Tipping opens very soon" note instead of leaving the page.
+- In the Stripe Payment Link, set "After payment" to redirect to `https://quantumsalzman.com/thank-you/`. That page is `thank-you/index.html` (noindex).

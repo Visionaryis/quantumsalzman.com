@@ -258,6 +258,20 @@
   .csend:hover { background:color-mix(in srgb,var(--quantum,#7a5cff) 85%,#000); } .csend[disabled] { opacity:.6; cursor:wait; }
   .cerr { margin:0; color:#b3261e; font-size:14px; min-height:0; }
   .cok { margin:0; padding:12px 14px; border-radius:4px; background:#e3f1ec; color:#14523d; font-size:15px; }
+  .tipjar { border-top:1px solid var(--hairline); padding:clamp(3rem,7vw,6rem) clamp(1.25rem,4vw,4rem); }
+  .tipwrap { max-width:1180px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:clamp(1.5rem,4vw,3rem); background:var(--tint); border-radius:6px; padding:clamp(1.75rem,4vw,3rem); }
+  .tipcopy { max-width:44rem; }
+  .tipcopy h2 { font-weight:300; font-size:clamp(1.8rem,3.6vw,2.6rem); line-height:1.12; margin:12px 0 12px; }
+  .tipcopy p { color:var(--muted); margin:0; max-width:46ch; }
+  .tipact { display:grid; gap:10px; justify-items:start; }
+  .tipbtn { display:inline-flex; align-items:center; gap:10px; font-weight:500; font-size:16px; letter-spacing:.04em; color:#fff; background:var(--quantum); border-radius:999px; padding:15px 26px; min-height:50px; text-decoration:none; }
+  .tipbtn:hover { background:color-mix(in srgb,var(--quantum) 85%,#000); }
+  .tipbtn svg { width:20px; height:20px; }
+  .tipnote { font-size:13px; color:var(--muted); margin:0; }
+  .tipsoon { font-size:14px; color:var(--quantum-ink); margin:0; }
+  .pnav .tip-btn { margin-left:auto; flex:none; font-size:.8rem; font-weight:500; letter-spacing:.08em; text-transform:uppercase; color:var(--quantum-ink); border:1px solid var(--quantum); border-radius:999px; padding:.5rem 1rem; text-decoration:none; white-space:nowrap; }
+  .pnav .tip-btn + .collab-btn { margin-left:.5rem; }
+  @media (max-width:860px) { .pnav .tip-btn { display:none; } }
   .tocollab { color:var(--ink); font-weight:500; text-underline-offset:4px; }
   .ctry-home { margin-top:1rem; font-size:.9rem; color:var(--muted); } .ctry-home p { display:flex; gap:.6rem; align-items:flex-start; margin:.45rem 0; } .ctry-home b { color:var(--ink); font-weight:500; margin-right:.35rem; } .ctry-home a { color:var(--quantum-ink); text-underline-offset:4px; } .cflag { width:24px; height:16px; flex:0 0 auto; margin-top:.2rem; border-radius:2px; box-shadow:0 0 0 1px var(--hairline); }
   .pnav .collab-btn { margin-left:auto; flex:none; font:inherit; font-size:.8rem; font-weight:500; letter-spacing:.08em; text-transform:uppercase; background:var(--ink); color:var(--ground); border:0; border-radius:999px; padding:.55rem 1rem; min-height:40px; cursor:pointer; white-space:nowrap; }
@@ -272,7 +286,7 @@
 <div class="q">quantum</div><div class="s">SALZMAN</div>
 <p class="role"><span class="nw">Interconnected personas</span><br><span class="nw">// connecting people and places</span></p>
 <div class="focus" id="focus"><h2 id="focusTitle">Six personas, one circle</h2><p id="focusText">Each persona flows into the next. Choose any of them to zoom in.</p></div>
-<p class="pro"><a class="tocollab" href="#collaborate">Collaborate with me</a> <span aria-hidden="true">·</span> <a class="tocollab" href="audiowellnesscasestudy/index.html">Audio wellness case study</a> <span aria-hidden="true">·</span> <a class="tocollab" href="wellnesscasestudies/index.html">Wellness center case studies</a> <span aria-hidden="true">·</span> <a class="tocollab" href="wellnesspartnerships/index.html">Wellness partnerships</a> <span aria-hidden="true">·</span> <a class="tocollab" href="venuepartnerships/index.html">Hotel &amp; venue partnerships</a></p>
+<p class="pro"><a class="tocollab" href="#collaborate">Collaborate with me</a> <span aria-hidden="true">·</span> <a class="tocollab" href="#tip">Tip jar</a> <span aria-hidden="true">·</span> <a class="tocollab" href="audiowellnesscasestudy/index.html">Audio wellness case study</a> <span aria-hidden="true">·</span> <a class="tocollab" href="wellnesscasestudies/index.html">Wellness center case studies</a> <span aria-hidden="true">·</span> <a class="tocollab" href="wellnesspartnerships/index.html">Wellness partnerships</a> <span aria-hidden="true">·</span> <a class="tocollab" href="venuepartnerships/index.html">Hotel &amp; venue partnerships</a></p>
 <div class="ctry-home" aria-label="Partnerships by country"><p><svg class="cflag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#A51931"/><rect y="3.33" width="30" height="13.34" fill="#F4F5F8"/><rect y="6.67" width="30" height="6.66" fill="#2D2A4A"/></svg><span><b>Thailand partnerships</b> <a href="wellnesspartnerships/th/index.html" lang="th" hreflang="th">ศูนย์เวลเนส</a> <span aria-hidden="true">·</span> <a href="venuepartnerships/th/index.html" lang="th" hreflang="th">โรงแรม ร้านอาหาร และสถานที่อื่น ๆ</a></span></p><p><svg class="cflag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="10" fill="#CE1126"/><rect y="10" width="30" height="10" fill="#F4F5F8"/></svg><span><b>Indonesia partnerships</b> <a href="wellnesspartnerships/id/index.html" lang="id" hreflang="id">Pusat wellness</a> <span aria-hidden="true">·</span> <a href="venuepartnerships/id/index.html" lang="id" hreflang="id">Hotel, restoran, dan tempat lainnya</a></span></p></div>
 </div>
 <div class="stage"><div id="world"><svg id="wheel" viewBox="0 0 1000 1000" role="group" aria-label="Six personas in a circle"></svg></div><p class="hint">Select a persona to zoom in</p></div>
@@ -359,6 +373,20 @@
 
 
 </div>
+<section id="tip" class="tipjar" aria-labelledby="tip-h">
+<div class="tipwrap">
+<div class="tipcopy">
+<div class="label"><span class="rings"><i></i><i></i><i></i></span>TIP JAR</div>
+<h2 id="tip-h">Enjoyed the content? Fuel the next adventure.</h2>
+<p>The reviews, interviews and guides here are free. If something helped you plan a trip, find a clinic or discover a place worth visiting, you can leave a tip of any amount.</p>
+</div>
+<div class="tipact">
+<a class="tipbtn tiplink" id="tipbtn" href="https://buy.stripe.com/REPLACE_WITH_STRIPE_TIP_LINK" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v3M11.5 3v3"/></svg>Tip Quantum</a>
+<p class="tipnote">Secure checkout by Stripe · cards, Apple Pay and Google Pay</p>
+<p class="tipsoon" id="tipsoon" role="status" hidden>Tipping opens very soon. Thank you for the thought.</p>
+</div>
+</div>
+</section>
 <footer><div class="wrap">Quantum Salzman</div></footer>
 <div aria-label="Photo viewer" aria-modal="true" class="lb" id="lb" role="dialog"><img alt=""/><p></p></div>
 <script>
@@ -459,6 +487,7 @@ lb.addEventListener('click',function(){lb.classList.remove('on')});document.addE
       x.addEventListener('click',function(){if(k!==cur){var r=x.getBoundingClientRect();open(k,r.left+r.width/2,r.bottom);}});
       sp.appendChild(x);});
     nav.appendChild(sp);
+    var tb=document.getElementById('tipbtn');if(tb&&tb.getAttribute('href').indexOf('REPLACE_WITH_STRIPE_TIP_LINK')<0){var ta=document.createElement('a');ta.className='tip-btn tiplink';ta.href=tb.getAttribute('href');ta.rel='noopener';ta.textContent='Tip';nav.appendChild(ta);}
     var cb=document.createElement('button');cb.type='button';cb.className='collab-btn';cb.textContent='Collaborate';cb.addEventListener('click',function(){close();setTimeout(function(){document.getElementById('collaborate').scrollIntoView({behavior:reduce?'auto':'smooth'});},reduce?0:760);});nav.appendChild(cb);
     var m=p.querySelector('.arcmark');m.setAttribute('viewBox','0 0 1000 1000');
     S.forEach(function(s,k){var e=document.createElementNS(NS,'path');e.setAttribute('d',sector(k*W-W/2+1,k*W+W/2-1,300,470));e.setAttribute('fill',s.c);e.setAttribute('fill-opacity',k===i?1:.28);m.appendChild(e);});
@@ -525,6 +554,14 @@ lb.addEventListener('click',function(){lb.classList.remove('on')});document.addE
     fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}}).then(function(r){
       if(!r.ok) throw 0; f.querySelectorAll('input,select,textarea').forEach(function(x){if(x.type!=='hidden')x.value='';}); ok.hidden=false; btn.textContent='Sent';
     }).catch(function(){btn.disabled=false; btn.textContent='Send collaboration request'; err.textContent='The request could not be sent from here. Please email quantumsalzman@gmail.com instead.';});
+  });
+})();
+(function(){
+  /* Tip links stay inert until the real Stripe Payment Link replaces the placeholder in #tipbtn. */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('.tiplink'); if(!a) return;
+    if(a.getAttribute('href').indexOf('REPLACE_WITH_STRIPE_TIP_LINK')<0) return;
+    e.preventDefault(); var n=document.getElementById('tipsoon'); if(n) n.hidden=false;
   });
 })();
 </script>
