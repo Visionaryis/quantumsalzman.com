@@ -269,9 +269,11 @@
   .tipbtn svg { width:20px; height:20px; }
   .tipnote { font-size:13px; color:var(--muted); margin:0; }
   .tipsoon { font-size:14px; color:var(--quantum-ink); margin:0; }
+  .tipqr { display:flex; align-items:center; gap:12px; margin:6px 0 0; font-size:13px; color:var(--muted); } .tipqr img { width:96px; height:auto; border-radius:8px; }
+  @media (max-width:760px) { .tipqr { display:none; } }
   .pnav .tip-btn { margin-left:auto; flex:none; font-size:.8rem; font-weight:500; letter-spacing:.08em; text-transform:uppercase; color:var(--quantum-ink); border:1px solid var(--quantum); border-radius:999px; padding:.5rem 1rem; text-decoration:none; white-space:nowrap; }
   .pnav .tip-btn + .collab-btn { margin-left:.5rem; }
-  @media (max-width:860px) { .pnav .tip-btn { display:none; } }
+  @media (max-width:1100px) { .pnav .tip-btn { display:none; } }
   .tocollab { color:var(--ink); font-weight:500; text-underline-offset:4px; }
   .ctry-home { margin-top:1rem; font-size:.9rem; color:var(--muted); } .ctry-home p { display:flex; gap:.6rem; align-items:flex-start; margin:.45rem 0; } .ctry-home b { color:var(--ink); font-weight:500; margin-right:.35rem; } .ctry-home a { color:var(--quantum-ink); text-underline-offset:4px; } .cflag { width:24px; height:16px; flex:0 0 auto; margin-top:.2rem; border-radius:2px; box-shadow:0 0 0 1px var(--hairline); }
   .pnav .collab-btn { margin-left:auto; flex:none; font:inherit; font-size:.8rem; font-weight:500; letter-spacing:.08em; text-transform:uppercase; background:var(--ink); color:var(--ground); border:0; border-radius:999px; padding:.55rem 1rem; min-height:40px; cursor:pointer; white-space:nowrap; }
@@ -381,8 +383,9 @@
 <p>The reviews, interviews and guides here are free. If something helped you plan a trip, find a clinic or discover a place worth visiting, you can leave a tip of any amount.</p>
 </div>
 <div class="tipact">
-<a class="tipbtn tiplink" id="tipbtn" href="https://buy.stripe.com/REPLACE_WITH_STRIPE_TIP_LINK" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v3M11.5 3v3"/></svg>Tip Quantum</a>
+<a class="tipbtn tiplink" id="tipbtn" href="https://buy.stripe.com/6oU8wHeCPbdq3rm1po0gw00" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v3M11.5 3v3"/></svg>Tip Quantum</a>
 <p class="tipnote">Secure checkout by Stripe · cards, Apple Pay and Google Pay</p>
+<p class="tipqr"><img src="img/tip-qr.png" alt="QR code that opens the Quantum Salzman tip page" width="120" height="143"><span>Or scan to tip from your phone</span></p>
 <p class="tipsoon" id="tipsoon" role="status" hidden>Tipping opens very soon. Thank you for the thought.</p>
 </div>
 </div>

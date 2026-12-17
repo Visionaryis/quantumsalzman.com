@@ -33,5 +33,5 @@ If domain restriction is turned on in Formspree, add `quantumsalzman.com` to the
 
 ## Tip jar (Stripe)
 - The home page has a "Tip jar" section (`#tip`) and a "Tip jar" link under the intro. Persona panels show a "Tip" button next to Collaborate once the link is live.
-- To go live, replace `https://buy.stripe.com/REPLACE_WITH_STRIPE_TIP_LINK` in `index.html` (the `#tipbtn` link) with the Stripe Payment Link. Until then the button shows a "Tipping opens very soon" note instead of leaving the page.
+- Live Stripe Payment Link: `https://buy.stripe.com/6oU8wHeCPbdq3rm1po0gw00` (in `index.html`, the `#tipbtn` link; the persona-panel Tip button copies it). `img/tip-qr.png` is the same link as a QR code, shown on desktop only.
 - In the Stripe Payment Link, set "After payment" to redirect to `https://quantumsalzman.com/thank-you/`. That page is `thank-you/index.html` (noindex).
