@@ -32,6 +32,6 @@ If domain restriction is turned on in Formspree, add `quantumsalzman.com` to the
 - `danielteperman/` — placeholder portfolio site for Daniel (stories, drawings, Lego, music, videos). Intentionally not linked from the home page and marked `noindex`; reach it at quantumsalzman.com/danielteperman.
 
 ## Tip jar (Stripe)
-- The home page has a "Pay it forward" tip section (`#tip`) and a "Pay it forward" link under the intro, aimed at past collaborators. Persona panels show a "Tip" button next to Collaborate once the link is live.
-- Live Stripe Payment Link: `https://buy.stripe.com/6oU8wHeCPbdq3rm1po0gw00` (in `index.html`, the `#tipbtn` link; the persona-panel Tip button copies it). `img/tip-qr.png` is the same link as a QR code, shown on desktop only.
+- The "Pay it forward" tip section sits directly under the collaboration form, with no link to it from the intro or persona panels. Share it directly: https://quantumsalzman.com/#tip
+- Live Stripe Payment Link: `https://buy.stripe.com/6oU8wHeCPbdq3rm1po0gw00` (in `index.html`, the `#tipbtn` link). `img/tip-qr.png` is the same link as a QR code, shown on desktop only.
 - In the Stripe Payment Link, set "After payment" to redirect to `https://quantumsalzman.com/thank-you/`. That page is `thank-you/index.html` (noindex).
