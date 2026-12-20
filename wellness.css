@@ -209,3 +209,7 @@ html[lang="th"] .stats span { letter-spacing:.02em; }
   .card { width:220px; margin:0 -8px 20px; } .card.land { width:280px; }
 }
 @media (prefers-reduced-motion: reduce) { .card { transition:none; } }
+
+.video.yt { aspect-ratio:16/9; }
+.video.yt iframe, .case-photo.yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.case-photo.yt { min-height:0; aspect-ratio:16/9; align-self:center; }
