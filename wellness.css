@@ -220,3 +220,29 @@ html[lang="th"] .stats span { letter-spacing:.02em; }
 .shortcopy p { color:var(--muted); max-width:34em; }
 .shortcopy .btns { display:flex; flex-wrap:wrap; gap:14px 20px; align-items:center; }
 @media (max-width:700px) { .shortsec { grid-template-columns:1fr; } .short { max-width:320px; width:100%; margin:0 auto; } }
+
+.case-photo.yts { min-height:560px; display:grid; place-items:center; padding:20px; }
+.case-photo.yts iframe { position:static; width:auto; height:100%; max-height:620px; aspect-ratio:9/16; border:0; border-radius:12px; }
+.seq { display:flex; align-items:center; gap:10px; overflow-x:auto; padding:6px 2px 14px; scroll-snap-type:x mandatory; }
+.seq-step { margin:0; flex:1 1 150px; min-width:140px; max-width:180px; scroll-snap-align:start; }
+.seq-step button { all:unset; display:block; cursor:zoom-in; border-radius:10px; overflow:hidden; }
+.seq-step button:focus-visible { outline:2px solid var(--quantum); outline-offset:3px; }
+.seq-step img { display:block; width:100%; aspect-ratio:3/4; object-fit:cover; }
+.seq-step figcaption { font-size:13px; margin-top:8px; line-height:1.35; color:var(--muted); }
+.seq-step figcaption b { display:block; color:var(--ink); font-weight:500; }
+.seq-arrow { flex:0 0 auto; font-size:22px; color:var(--quantum-ink); }
+.lba { display:grid; gap:14px; }
+.lba-row { display:grid; grid-template-columns:minmax(0,10rem) repeat(3,minmax(0,1fr)); gap:12px; align-items:center; }
+.lba-lbl { font-weight:500; font-size:15px; }
+.lba figure { margin:0; }
+.lba img { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:8px; }
+.lba figcaption { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-top:6px; }
+.lba .ref { opacity:.85; }
+.lba-tbl { overflow-x:auto; margin-top:22px; }
+.lba-tbl table { width:100%; border-collapse:collapse; font-size:15px; min-width:420px; }
+.lba-tbl th, .lba-tbl td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--hairline); }
+.lba-tbl th { font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); font-weight:500; }
+.lba-tbl td.better { color:#1F7A5C; font-weight:500; }
+.lba-tbl td.new { color:#A8324A; }
+.disc-note { font-size:13px; color:var(--muted); margin:10px 0 0; }
+@media (max-width:760px) { .lba-row { grid-template-columns:repeat(3,minmax(0,1fr)); } .lba-lbl { grid-column:1/-1; } .case-photo.yts { min-height:480px; } }
