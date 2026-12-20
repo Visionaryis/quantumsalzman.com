@@ -246,3 +246,10 @@ html[lang="th"] .stats span { letter-spacing:.02em; }
 .lba-tbl td.new { color:#A8324A; }
 .disc-note { font-size:13px; color:var(--muted); margin:10px 0 0; }
 @media (max-width:760px) { .lba-row { grid-template-columns:repeat(3,minmax(0,1fr)); } .lba-lbl { grid-column:1/-1; } .case-photo.yts { min-height:480px; } }
+
+.med-disc { margin:0 0 28px; padding:18px 22px; border-radius:12px; background:color-mix(in srgb,#A8324A 6%,transparent); border:1px solid color-mix(in srgb,#A8324A 28%,transparent); font-size:14px; line-height:1.55; color:var(--ink); }
+.med-disc b { display:block; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:#A8324A; margin-bottom:6px; font-weight:500; }
+.med-disc p { margin:0 0 8px; } .med-disc p:last-child { margin:0; color:var(--muted); }
+.disc-top { font-size:13px; color:var(--muted); margin:12px 0 0; font-style:italic; }
+.disc-wrap { padding:0 48px; }
+@media (max-width:760px){ .disc-wrap { padding:0 24px; } }
