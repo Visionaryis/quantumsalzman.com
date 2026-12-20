@@ -35,3 +35,6 @@ If domain restriction is turned on in Formspree, add `quantumsalzman.com` to the
 - The "Pay it forward" tip section sits directly under the collaboration form, with no link to it from the intro or persona panels. Share it directly: https://quantumsalzman.com/#tip
 - Live Stripe Payment Link: `https://buy.stripe.com/6oU8wHeCPbdq3rm1po0gw00` (in `index.html`, the `#tipbtn` link). `img/tip-qr.png` is the same link as a QR code, shown on desktop only.
 - In the Stripe Payment Link, set "After payment" to redirect to `https://quantumsalzman.com/thank-you/`. That page is `thank-you/index.html` (noindex).
+
+## Brand story
+- `quantumbrand/` — "The birth of Quantum Salzman": the origin of the name (Quantum treatment at Regen Therapy, Q 1 Sukhumvit in Bangkok) and the Q-hand mark, with its own `img/` folder.
