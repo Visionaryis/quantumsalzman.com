@@ -38,3 +38,4 @@ If domain restriction is turned on in Formspree, add `quantumsalzman.com` to the
 
 ## Brand story
 - `quantumbrand/` — "The birth of Quantum Salzman": the origin of the name (Quantum treatment at Regen Therapy, Q 1 Sukhumvit in Bangkok) and the Q-hand mark, with its own `img/` folder.
+- `img/q-approved.png` — the Q-approved icon (sculpted black hand with violet pointer). On the home page it sits under the tagline as a "Q-approved" seal linking to `quantumbrand/`, and marks recommended items in Product & Service Reviews (Google review cards with stars and product/service photos).
