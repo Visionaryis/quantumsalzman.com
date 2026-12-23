@@ -253,3 +253,5 @@ html[lang="th"] .stats span { letter-spacing:.02em; }
 .disc-top { font-size:13px; color:var(--muted); margin:12px 0 0; font-style:italic; }
 .disc-wrap { padding:0 48px; }
 @media (max-width:760px){ .disc-wrap { padding:0 24px; } }
+.names a { color:inherit; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:5px; text-decoration-color:var(--quantum); }
+.names a:hover { color:var(--quantum-ink); }
